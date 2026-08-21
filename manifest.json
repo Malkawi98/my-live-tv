@@ -1,0 +1,41 @@
+{
+ "id": "com.malkawi.mytv",
+ "version": "1.0.0",
+ "name": "My Live TV — USA + Jordan/MENA",
+ "description": "714 live TV channels (USA, Jordan, Middle East) with 7 backup streams. Every stream verified reachable at build time. Genres: Arabic, Documentary, Jordan, Kids, Movies, News, Sports, USA",
+ "logo": "https://iptv-org.github.io/iptv/logo.png",
+ "resources": [
+  "catalog",
+  "meta",
+  "stream"
+ ],
+ "types": [
+  "tv"
+ ],
+ "idPrefixes": [
+  "mytv-"
+ ],
+ "catalogs": [
+  {
+   "type": "tv",
+   "id": "all",
+   "name": "My Live TV",
+   "extra": [
+    {
+     "name": "genre",
+     "options": [
+      "Arabic",
+      "Documentary",
+      "Jordan",
+      "Kids",
+      "Movies",
+      "News",
+      "Sports",
+      "USA"
+     ],
+     "isRequired": false
+    }
+   ]
+  }
+ ]
+}

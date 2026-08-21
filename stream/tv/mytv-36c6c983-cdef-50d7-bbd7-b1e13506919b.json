@@ -1,0 +1,1 @@
+{"streams": [{"url": "https://mblenmain01.telesur.ultrabase.net/mblivev3/480p/playlist.m3u8", "name": "Telesur English", "title": "Main · AR", "behaviorHints": {"notWebReady": true}}, {"url": "https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/playlist.m3u8", "name": "Telesur English", "title": "Backup 1 · AR", "behaviorHints": {"notWebReady": true}}]}
