@@ -1,8 +1,8 @@
 {
  "id": "com.malkawi.mytv",
- "version": "3.0.0",
+ "version": "4.0.0",
  "name": "My Live TV — USA + Jordan/MENA",
- "description": "100 major live TV networks (Middle East, Jordan, global news). Every stream validated by fetching real video segment data. Genres: Documentary, Entertainment, General, Jordan, Kids, Music, News, Religious, Sports",
+ "description": "99 live TV channels (Middle East, Jordan, global news) — soccer only for sports. Segment-validated. Genres: Documentary, Entertainment, General, Jordan, Kids, Music, News, Religious, Soccer",
  "logo": "https://iptv-org.github.io/iptv/logo.png",
  "resources": [
   "catalog",
@@ -32,7 +32,7 @@
       "Music",
       "News",
       "Religious",
-      "Sports"
+      "Soccer"
      ],
      "isRequired": false
     }
